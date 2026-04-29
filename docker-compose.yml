@@ -1,0 +1,17 @@
+version: '3'
+
+services:
+  usuarios:
+    image: nginx
+    ports:
+      - "3001:80"
+
+  productos:
+    image: nginx
+    ports:
+      - "3002:80"
+
+  pagos:
+    image: nginx
+    ports:
+      - "3003:80"
