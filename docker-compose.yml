@@ -1,6 +1,11 @@
-version: '3'
-
 services:
+  frontend:
+    image: nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
+
   usuarios:
     image: nginx
     ports:

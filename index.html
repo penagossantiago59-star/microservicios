@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Microservicios - Tienda</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      margin: 0;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      color: #333;
+      padding: 25px;
+      border-radius: 15px;
+      width: 220px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #667eea;
+      color: white;
+      cursor: pointer;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #5a67d8;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Arquitectura de Microservicios</h1>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Usuarios</h2>
+    <p>Gestión de usuarios</p>
+    <button onclick="abrirServicio(3001)">Abrir</button>
+  </div>
+
+  <div class="card">
+    <h2>Productos</h2>
+    <p>Catálogo de productos</p>
+    <button onclick="abrirServicio(3002)">Abrir</button>
+  </div>
+
+  <div class="card">
+    <h2>Pagos</h2>
+    <p>Procesamiento de pagos</p>
+    <button onclick="abrirServicio(3003)">Abrir</button>
+  </div>
+
+</div>
+
+<script>
+function abrirServicio(puerto) {
+  window.open("http://198.211.101.235:" + puerto, "_blank");
+}
+</script>
+
+</body>
+</html>
